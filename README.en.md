@@ -42,9 +42,9 @@ dsh plugin --profile <your-profile> add dsh-find-plugins
 
 Then restart DSH. The agent gains one tool, `find_dsh_plugins`.
 
-Requires DSH from 0.1.5-rc.2 up to (but excluding) 0.3.0, prereleases included, and Node ≥ 22. The
+Requires DSH from 0.3.0-rc.1 up to (but excluding) 0.4.0, prereleases included, and Node ≥ 22. The
 range is declared as `engines.dsh`, so `dsh plugin` checks it before installing and names the exact
-range when it does not match; `0.2.1-rc.2` (the current desktop release) is the version this is
+range when it does not match; `0.3.0-rc.2` (the current desktop release) is the version this is
 verified against.
 
 > `dsh-tools` provides the `tools` service and **must share one instance with the host**, so it is a
