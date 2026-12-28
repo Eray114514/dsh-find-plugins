@@ -1,6 +1,6 @@
 {
   "name": "dsh-find-plugins",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Find DSH plugins across five community catalogs plus live GitHub and npm search, ranked by relevance × trust × freshness × popularity — not stars alone.",
   "type": "module",
   "main": "lib/index.js",
